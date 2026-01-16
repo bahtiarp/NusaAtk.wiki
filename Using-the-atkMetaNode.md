@@ -18,12 +18,10 @@ So you would like to know how to use the atkMetaNode in practice? Well here it c
   iso_code       varchar(2)       not null, unique
   name           varchar(100)     not null
 
-`
-  class Contact extends atkMetaNode
-  {
-    public static function meta($policy)
-    {
-      $policy->hasOne("country");
-    }
-  }
-`
+```php
+<?php
+// Your PHP code goes here
+$variable = "Hello World";
+echo $variable;
+?>
+```
