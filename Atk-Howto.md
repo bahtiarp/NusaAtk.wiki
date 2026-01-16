@@ -1,5 +1,5 @@
 **Nodes**
-* [Using the atkMetaNode](https://pakkodian.nusahosting.com/wiki/Using_the_atkMetaNode)
+* [Using the atkMetaNode](Using the atkMetaNode)
 * [Custom (record) actions](https://pakkodian.nusahosting.com/wiki/Custom_(record)_actions)
 * [Using modifiers](https://pakkodian.nusahosting.com/wiki/Using_modifiers)
 * [Including modifiers when extending nodes](https://pakkodian.nusahosting.com/wiki/Including_modifiers_when_extending_nodes)
