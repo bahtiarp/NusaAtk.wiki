@@ -76,7 +76,7 @@ following columns:
 Initially we will also create a meta node for this table in just a
 single line of code, just like before:
 
-```phpclass Contact extends atkMetaNode {}```
+<php>class Contact extends atkMetaNode {}</php>
 
 But if we do this, you will see you just get a simple country_id field,
 in which a user can enter the numerical identifier of a certain country.
@@ -85,7 +85,7 @@ country identifiers are valid and secondly what identifier belongs to
 which country. We can do better than that, let's use a many-to-one
 relation. Change the contact node code to the following:
 
-```php
+<php>
 
 ` class Contact extends atkMetaNode`  
 ` {`  
@@ -95,7 +95,7 @@ relation. Change the contact node code to the following:
 `   }`  
 ` }`
 
-```
+</php>
 
 Now the user will be presented with a list of countries, but
 unfortunately this list still consists of only the numerical identifier
@@ -108,7 +108,7 @@ name (which is currently defined in the descriptor_def method)? Simply
 add a second parameter to the call to the hasOne method in which we
 define the descriptor template:
 
-```php
+<php>
 
 ` class Contact extends atkMetaNode`  
 ` {`  
@@ -118,7 +118,7 @@ define the descriptor template:
 `   }`  
 ` }`
 
-```
+</php>
 
 That looks more like it! But what did we really do here? Well first of
 all we've implemented the special meta method. This method is called
@@ -140,7 +140,7 @@ in (more on this later).
 Ofcourse there are more hinting methods you can use. Let's give an
 example:
 
-```php
+<php>
 
 ` class Contact extends atkMetaNode`  
 ` {`  
@@ -153,7 +153,7 @@ example:
 `   }`  
 ` }`
 
-```
+</php>
 
 The setIncludes method can be used to specify the only columns this node
 should consist of. In the example above we told the policy to only
@@ -187,7 +187,7 @@ names based on the supplied accessor name. If we would like to show the
 contacts in a certain country we could supply the meta policy for the
 country node with the following hint:
 
-```php
+<php>
 
 ` class Country extends atkMetaNode`  
 ` {`  
@@ -197,7 +197,7 @@ country node with the following hint:
 `   } `  
 ` }`
 
-```
+</php>
 
 As you can see we did not specify a module name. The atkMetaPolicy will
 first try to find a node matching the given name inside the module of
@@ -221,7 +221,7 @@ fortunately there is a nicer way to do this, just add an instance
 variable named \$table to your class and give it as value the table name
 you want to use:
 
-```php
+<php>
 
 ` class Country extends atkMetaNode`  
 ` {`  
@@ -233,7 +233,7 @@ you want to use:
 `   } `  
 ` }`
 
-```
+</php>
 
 There are other variables you can use to specify a different meta
 policy, a different sequence name etc. For now, just look at the sources
