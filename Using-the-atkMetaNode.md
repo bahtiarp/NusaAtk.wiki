@@ -25,7 +25,7 @@ then creating a (meta) node for the country table is simply a matter of creating
 That's it! If you would call the admin action on the country node in your browser you will see that you have a fully functional node for managing countries. The node will consist of two fields, one for entering the iso code and one for entering the country name. Both fields will be mandatory and ATK will check if you enter a unique value in the iso code field. If you add a new country the country_id field will automatically be filled with the next sequence value. The country_id field is hidden because ATK knows this is an auto incrementing primary key field.
 
 Now, let's create a second table, called contact, consisting of the following columns:
-
+```
   Name           Type             Extra
   -------------- ---------------- ---------------------------------
   contact_id     number           not null, primary key, sequence
@@ -40,7 +40,7 @@ Now, let's create a second table, called contact, consisting of the following co
   birthdate      date
   country_id     number           references country(country_id)
 
-
+```
 Initially we will also create a meta node for this table in just a single line of code, just like before:
 ```php
 class Contact extends atkMetaNode {}
