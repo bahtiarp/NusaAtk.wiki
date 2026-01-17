@@ -41,7 +41,7 @@ Now, let's create a second table, called contact, consisting of the following co
 
 Initially we will also create a meta node for this table in just a single line of code, just like before:
 
-```phpclass Contact extends atkMetaNode {}```
+```php class Contact extends atkMetaNode {} ```
 
 
 But if we do this, you will see you just get a simple country_id field, in which a user can enter the numerical identifier of a certain country. Not that user friendly, is it? First of all a user needs to know what country identifiers are valid and secondly what identifier belongs to which country. We can do better than that, let's use a many-to-one relation. Change the contact node code to the following:
