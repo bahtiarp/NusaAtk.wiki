@@ -1,4 +1,3 @@
-
 == Preface ==
 
 One of the great strengths of ATK is the small amount of code you need to accomplish various tasks. The last few months there have been some new developments which will make it possible to use even less code. This howto is a quick introduction to the [[atkMetaNode]] which makes it possible to write a node in just a single line of code. Certain parts of this howto require some insight in the way normal atkNode's work, but for the most part no internal ATK knowledge is needed.
