@@ -11,16 +11,16 @@ The atkMetaNode uses meta data readily available in the database to determine of
 == Show me the way==
 
 So you would like to know how to use the atkMetaNode in practice? Well here it comes. If our database would contain a table called country which consists of the following columns:
-
+```
   Name           Type             Extra
   -------------- ---------------- ---------------------------------
   country_id     number           not null, primary key, sequence
   iso_code       varchar(2)       not null, unique
   name           varchar(100)     not null
-
+```
 then creating a (meta) node for the country table is simply a matter of creating a file called class.country.inc in your ATK module which consists of the following code:
 
-  class Country extends atkMetaNode {}
+```  class Country extends atkMetaNode {} ```
 
 That's it! If you would call the admin action on the country node in your browser you will see that you have a fully functional node for managing countries. The node will consist of two fields, one for entering the iso code and one for entering the country name. Both fields will be mandatory and ATK will check if you enter a unique value in the iso code field. If you add a new country the country_id field will automatically be filled with the next sequence value. The country_id field is hidden because ATK knows this is an auto incrementing primary key field.
 
