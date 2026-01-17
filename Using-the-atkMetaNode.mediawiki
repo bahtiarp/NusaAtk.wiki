@@ -1,4 +1,3 @@
-{{Howto|Intermediate|[[Peter C. Verhage]] <peter@achievo.org>}}
 
 == Preface ==
 
